@@ -1,7 +1,7 @@
 {
   "name": "Condensation Connect",
-  "short_name": "Condensation",
-  "description": "Connect and collaborate with Condensation Connect.",
+  "short_name": "Condensation Connect",
+  "description": "Chat and Call people on this site.",
   "id": "/",
   "start_url": "/",
   "scope": "/",
