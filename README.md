@@ -1,4 +1,4 @@
-# ** Condensation Connect **
+# Condensation Connect
 
 This is a Discord alternative/chat app I made.
 
