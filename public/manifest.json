@@ -1,0 +1,20 @@
+{
+  "name": "Condensation Connect",
+  "short_name": "Condensation",
+  "description": "Connect and collaborate with Condensation Connect.",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#121212",
+  "theme_color": "#121212",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
