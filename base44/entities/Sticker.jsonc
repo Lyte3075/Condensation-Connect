@@ -1,0 +1,27 @@
+{
+  "name": "Sticker",
+  "type": "object",
+  "properties": {
+    "server_id": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    },
+    "image_url": {
+      "type": "string"
+    },
+    "pack": {
+      "type": "string",
+      "default": ""
+    },
+    "added_by_id": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "server_id",
+    "name",
+    "image_url"
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "name": "Profile",
+  "type": "object",
+  "properties": {
+    "user_id": {
+      "type": "string"
+    },
+    "username": {
+      "type": "string"
+    },
+    "email": {
+      "type": "string"
+    },
+    "display_name": {
+      "type": "string"
+    },
+    "bio": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "online",
+        "idle",
+        "dnd",
+        "invisible"
+      ],
+      "default": "online"
+    },
+    "avatar_url": {
+      "type": "string"
+    },
+    "accent_color": {
+      "type": "string",
+      "default": "#CCFF00"
+    },
+    "theme_mode": {
+      "type": "string",
+      "enum": [
+        "dark",
+        "light",
+        "system"
+      ],
+      "default": "dark"
+    },
+    "font_family": {
+      "type": "string",
+      "default": "jakarta"
+    },
+    "chat_bg": {
+      "type": "string",
+      "default": "none"
+    },
+    "allow_friend_requests": {
+      "type": "boolean",
+      "default": true
+    },
+    "allow_dms": {
+      "type": "boolean",
+      "default": true
+    },
+    "notify_mentions": {
+      "type": "boolean",
+      "default": true
+    },
+    "notify_friend_requests": {
+      "type": "boolean",
+      "default": true
+    },
+    "notify_server_alerts": {
+      "type": "boolean",
+      "default": true
+    },
+    "device_notifications": {
+      "type": "boolean",
+      "default": false
+    },
+    "server_order": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "default": []
+    },
+    "server_folders": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "server_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "id",
+          "name",
+          "server_ids"
+        ]
+      },
+      "default": []
+    }
+  },
+  "required": [
+    "user_id",
+    "username"
+  ]
+}

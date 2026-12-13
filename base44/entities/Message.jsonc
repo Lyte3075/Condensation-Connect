@@ -1,0 +1,119 @@
+{
+  "name": "Message",
+  "type": "object",
+  "properties": {
+    "channel_id": {
+      "type": "string"
+    },
+    "author_id": {
+      "type": "string"
+    },
+    "author_username": {
+      "type": "string"
+    },
+    "author_avatar": {
+      "type": "string"
+    },
+    "content": {
+      "type": "string"
+    },
+    "attachments": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "url": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "kind": {
+            "type": "string",
+            "enum": [
+              "image",
+              "video",
+              "file"
+            ],
+            "default": "file"
+          }
+        },
+        "required": [
+          "url"
+        ]
+      },
+      "default": []
+    },
+    "sticker_url": {
+      "type": "string"
+    },
+    "sticker_name": {
+      "type": "string"
+    },
+    "forwarded_from": {
+      "type": "string"
+    },
+    "reply_to": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "author_username": {
+          "type": "string"
+        },
+        "content": {
+          "type": "string"
+        },
+        "sticker_url": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "author_username"
+      ]
+    },
+    "reactions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "key": {
+            "type": "string"
+          },
+          "kind": {
+            "type": "string",
+            "enum": [
+              "emoji",
+              "image"
+            ],
+            "default": "emoji"
+          },
+          "url": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "user_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "key",
+          "user_ids"
+        ]
+      },
+      "default": []
+    }
+  },
+  "required": [
+    "channel_id",
+    "author_id",
+    "content"
+  ]
+}
